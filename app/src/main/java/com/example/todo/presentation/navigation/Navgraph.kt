@@ -23,15 +23,10 @@ fun TodoNavGraph(navController: NavHostController){
               LoginScreen(navController)
           }
           composable("dashboard") {
-              DashboardScreen(
-                  //properties for the composable
-                  navController
-              )
+              DashboardScreen(navController)
           }
           composable("forgotpassword") {
-              ForgotPassword(
-                  navController
-            )
+              ForgotPassword(navController)
           }
 
           composable("apiroute"){
